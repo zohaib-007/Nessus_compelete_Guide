@@ -8,7 +8,7 @@ For example, if a Windows computer has outdated software or missing security upd
 
 Nessus is commonly used in vulnerability management, penetration testing, system security assessments, and network security.
 
-## How Does Nessus Work?
+## 1. How Does Nessus Work?
 
 Nessus performs vulnerability assessments through the following process:
 * **Target Selection:** The user specifies the IP address or hostname of the system to be scanned.
@@ -58,7 +58,7 @@ Nessus is important because:
 - It provides technical information that helps administrators fix security problems.
 - It helps SOC and vulnerability management teams understand the security condition of their systems.
 
-## Step 1: Download the Nessus Package
+## 3. Download the Nessus Package
 
 Nessus is a proprietary tool, meaning it cannot be installed directly via apt install. You must download the official Debian package.
   * Head over to the official Tenable Nessus Downloads page.
@@ -71,7 +71,7 @@ Nessus is a proprietary tool, meaning it cannot be installed directly via apt in
 </p>
 
 
-## Step 2: Install Nessus via Terminal
+## 4. Install Nessus via Terminal
 Once the .deb file is downloaded, use the Debian Package Manager (dpkg) to complete the installation.
 
   * **Navigate to your downloads directory**
@@ -88,7 +88,7 @@ Once the .deb file is downloaded, use the Debian Package Manager (dpkg) to compl
 
 
 
-## Step 3: Start and Enable the Nessus Service
+## 5. Start and Enable the Nessus Service
 
 Nessus runs as a web-based local daemon. After installation, the service is stopped by default.
 
@@ -109,7 +109,7 @@ Nessus runs as a web-based local daemon. After installation, the service is stop
 </p>
 
 
-## Step 4: Access the Web interface & Activation
+## 6. Access the Web interface & Activation
 
 Nessus utilizes a local web server interface listening on Port 8834 over SSL (https).
     * **Open your Kali Linux web browser and navigate to**
@@ -128,7 +128,7 @@ Nessus utilizes a local web server interface listening on Port 8834 over SSL (ht
 </p>
 
 
-## Step 5: Run a Real-Life Vulnerability Scan
+## 7. Run a Real-Life Vulnerability Scan
 
 Once compilation finishes, you can configure your first target infrastructure evaluation.
 
@@ -155,7 +155,7 @@ Once compilation finishes, you can configure your first target infrastructure ev
    * Click the Save drop-down array option and select Launch to initiate your live analysis packet delivery.
    * Click directly on your running item instance to see real-time updates inside the dashboard.
 
-# Step 6: Analyzing the Real-World Scan Results
+# 8. Analyzing the Real-World Scan Results
 
 When your assessment wraps up, Nessus groups discovered vulnerabilities under color-coded threat bands:
 
@@ -174,7 +174,7 @@ When your assessment wraps up, Nessus groups discovered vulnerabilities under co
   <img src="screenshots/nessus_scan.png">
 </p>
 
-# Step 7: Exporting Your Vulnerability Report
+# 9. Exporting Your Vulnerability Report
 
 To share findings with network administrators or attach your threat logs to an assessment portfolio:
 1. Click into the complete assessment instance page.
@@ -182,7 +182,7 @@ To share findings with network administrators or attach your threat logs to an a
 3. Select PDF or HTML report format layouts.
 4. Choose the Executive Summary options preset for structured documentation or Custom fields for fine-grained raw data analysis files.
 
-## Useful Troubleshooting Commands
+## 10. Useful Troubleshooting Commands
 1. Check IP configuration:
 
                                                               ipconfig
@@ -206,12 +206,16 @@ To share findings with network administrators or attach your threat logs to an a
 **These commands help identify basic networking, connectivity, and service-related problems.**
 
 
-## Conclusion
+## 11. Conclusion
 
 Nessus is a powerful vulnerability assessment tool that helps cybersecurity professionals identify security weaknesses in computer systems, servers, and networks.
+
 Through its scanning capabilities, plugin-based detection, vulnerability analysis, and reporting features, Nessus makes it easier to understand and manage security risks.
+
 During these practical exercises, we explored the installation and configuration of Nessus, performed vulnerability scans, analyzed open ports and services, investigated CVEs and severity levels, examined credentialed scanning, and verified vulnerability remediation.
+
 Learning Nessus provides a useful foundation for vulnerability management, penetration testing, network security, and SOC operations.
+
 The most important lesson is that vulnerability scanning is not just about finding security weaknesses. It is about understanding their impact, prioritizing risks, fixing problems, and verifying that systems are secure.
 
 
