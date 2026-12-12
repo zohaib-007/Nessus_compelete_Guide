@@ -20,7 +20,7 @@ Nessus performs vulnerability assessments through the following process:
 ## Nessus Scan Sequence:
 
 <p align="center">
-  <img src="screenshots/nessus_scan_seq.png.png">
+  <img src="screenshots/nessus_scan_seq.png">
 </p>
 
 
